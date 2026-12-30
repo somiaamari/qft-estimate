@@ -1,0 +1,22 @@
+{
+  "profile": {
+    "cycle_time_us": 50.0,
+    "gate_time_ns": 10000.0,
+    "name": "trapped_ion",
+    "p_phy": 0.0005
+  },
+  "resources": {
+    "circuit_depth": 57,
+    "clifford_gate_count": 76,
+    "estimated_t_count": 5880,
+    "gate_count": 160,
+    "one_qubit_gate_count": 92,
+    "qubit_count": 8,
+    "rotation_count": 84,
+    "synthesis_eps": 1e-06,
+    "synthesis_t_per_rotation_estimate": 70,
+    "t_gate_count": 0,
+    "two_qubit_gate_count": 68
+  },
+  "workload": "qft"
+}

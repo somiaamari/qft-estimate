@@ -1,0 +1,4 @@
+name = "superconducting"
+p_phy = 1e-3
+cycle_time_us = 1.0
+gate_time_ns = 50

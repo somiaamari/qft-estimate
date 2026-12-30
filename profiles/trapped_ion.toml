@@ -1,0 +1,4 @@
+name = "trapped_ion"
+p_phy = 5e-4
+cycle_time_us = 50.0
+gate_time_ns = 10000
